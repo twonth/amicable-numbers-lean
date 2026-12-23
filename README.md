@@ -20,8 +20,10 @@ artifacts agree with the freshly rebuilt artifacts for the compared local module
 The reported theorem axioms are only `propext`, `Classical.choice`, and `Quot.sound`.
 No mathematical result is assumed through a custom axiom, `sorry`, or `native_decide`.
 
-The main theorem has also passed the official Lean Comparator against an
-independent, Mathlib-only challenge, with real Linux sandboxing. This checks
+**Comparator passed** for `AmicableComparator.main_theorem`. The [run report](verification/comparator-status.json) records exit code 0. All 109 [recorded inputs](verification/comparator-source-hashes.json), including all 105 Lean files, match the checked hashes.
+
+The [run log](verification/comparator.log) shows the sandboxed Linux check
+against an independent, Mathlib-only challenge. Comparator checks
 the theorem statement and its definitions, the permitted axioms, and a fresh
 Lean kernel replay of the exported proof. See [COMPARATOR.md](COMPARATOR.md)
 for the result, exact tool revisions, and reproduction instructions. The
